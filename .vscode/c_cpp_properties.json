@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "name": "PROS Project",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "c:\\Users\\tthbr\\Downloads\\Towson_Terminators_Codebase\\Non-Competitive_Code\\2024-2025\\test-4\\Maybe this will work\\include",
+        "c:\\Users\\tthbr\\Downloads\\Towson_Terminators_Codebase\\Maybe this will work\\include",
+        "c:\\Users\\tthbr\\Downloads\\Maybe this will work\\include"
+      ],
+      "defines": [
+        "_DEBUG",
+        "UNICODE",
+        "_UNICODE"
+      ],
+      "compilerPath": "c:\\Users\\tthbr\\AppData\\Roaming\\Code\\User\\globalStorage\\sigbots.pros\\install\\pros-toolchain-windows\\usr\\bin\\arm-none-eabi-g++",
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++20",
+      "intelliSenseMode": "gcc-arm",
+      "browse": {
+        "path": [
+          "c:\\Users\\tthbr\\Downloads\\Maybe this will work"
+        ],
+        "limitSymbolsToIncludedHeaders": true,
+        "databaseFilename": ""
+      }
+    }
+  ],
+  "version": 4
+}
